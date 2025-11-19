@@ -1,0 +1,128 @@
+// File made and modified by @tlgm2308 (Twitter).
+// Please respect my works ;-;, and do not steal my code without permissions!
+// Original code by (c) Mojang & (c) Microsoft. All rights reserved.
+{
+  "third_party_server_screen": {
+    "$render_bg": true,
+    "$screen_bg_content|default": "common.screen_background",
+    "$screen_animations|default": [
+      "@common.container_screen_exit_animation_push",
+      "@common.container_screen_exit_animation_pop",
+      "@common.container_screen_entrance_animation_push",
+      "@common.container_screen_entrance_animation_pop",
+      "@common.screen_exit_animation_push_fade",
+      "@common.screen_exit_animation_pop_fade",
+      "@common.screen_entrance_animation_push_fade",
+      "@common.screen_entrance_animation_pop_fade"
+    ]
+  },
+  "standard_title_label": {
+    "type": "label",
+    "size": [ "default", 20 ],
+    "color": "$title_text_color",
+    "font_size": "large",
+    "text": "$text_name",
+    "property_bag": {
+      "#tts_dialog_title": "$text_name"
+    },
+    "bindings": [
+      {
+        "binding_type": "$title_text_binding_type",
+        "binding_condition": "$title_binding_condition",
+        "binding_name": "$text_name",
+        "binding_name_override": "$text_name"
+      },
+      {
+        "binding_type": "global",
+        "binding_condition": "once",
+        "binding_name": "#tts_dialog_title"
+      }
+    ],
+    "controls": [
+      {
+        "white_background": {
+          "type": "image",
+          "texture": "textures/ui/dialog_background_opaque",
+          "size": [ "100% + 16px", "100% + 12px" ],
+          "offset": [ 0, 0 ],
+          "layer": -1
+        }
+      }
+    ]
+  },
+  "main_panel_no_buttons": {
+    "type": "panel",
+    "anchor_from": "center",
+    "anchor_to": "center",
+    "$text_name|default": "",
+    "$panel_indent_size|default": [ "100% - 16px", "100% - 16px" ],
+    "$custom_background|default": "dialog_background_hollow_4",
+    "controls": [
+      {
+        "common_panel@common.common_panel": {
+          "$dialog_background": "$custom_background",
+          "$show_close_button": false,
+          "offset": [ 0, 10 ],
+          "layer": 3
+        }
+      },
+      {
+        "title_label@server_form.standard_title_label": {
+          "anchor_from": "top_left",
+          "anchor_to": "left_middle",
+          "offset": [ 8, 0 ],
+          "layer": 1
+        }
+      },
+      {
+        "panel_indent": {
+          "type": "panel",
+          "size": "$panel_indent_size",
+          "offset": [ 0, 19 ],
+          "anchor_from": "top_middle",
+          "anchor_to": "top_middle",
+          "layer": 4,
+          "controls": [
+            { "inside_header_panel@$child_control": {} }
+          ]
+        }
+      },
+      {
+        "tab_close_button": {
+          "type": "image",
+          "size": [ 24, 24 ],
+          "texture": "textures/ui/TabRightFrontTopMost",
+          "anchor_from": "top_right",
+          "anchor_to": "top_left",
+          "offset": [ -4, 10 ],
+          "layer": 5,
+          "controls": [
+            {
+              "close_button@common.close_button": {
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "offset": [ 0, 0 ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "long_form@server_form.main_panel_no_buttons": {
+    "size": [ 300, 190 ],
+    "$text_name": "#title_text",
+    "$title_text_binding_type": "none",
+    "$title_binding_condition": "none",
+    "$child_control": "server_form.long_form_panel",
+    "layer": 2
+  },
+  "custom_form@server_form.main_panel_no_buttons": {
+    "size": [ 300, 190 ],
+    "$text_name": "#title_text",
+    "$title_text_binding_type": "none",
+    "$title_binding_condition": "none",
+    "$child_control": "server_form.custom_form_panel",
+    "layer": 2
+  }
+}
