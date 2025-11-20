@@ -1,0 +1,18 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Fyennyi Survival",
+    "description": "Created in «Creative studio by Sergiy Morning» for Minecraft Bedrock Edition.",
+    "uuid": "046657ce-9023-43c6-ad54-c594107b9674",
+    "version": [ 0, 1, 0 ],
+    "min_engine_version": [ 1, 16, 100 ]
+  },
+  "modules": [
+    {
+      "description": "Created in «Creative studio by Sergiy Morning» for Minecraft Bedrock Edition.",
+      "type": "resources",
+      "uuid": "d211c341-2bc4-4294-a499-b6a9fa2fb997",
+      "version": [ 0, 1, 0 ]
+    }
+  ]
+}
