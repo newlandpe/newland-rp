@@ -47,13 +47,12 @@ def build_archive(root: Path, output_path: Path, files: list[Path]) -> None:
     with zipfile.ZipFile(
         output_path,
         mode="w",
-        compression=zipfile.ZIP_DEFLATED,
-        compresslevel=9,
+        compression=zipfile.ZIP_STORED,
     ) as archive:
         for path in files:
             rel_name = path.relative_to(root).as_posix()
             info = zipfile.ZipInfo(filename=rel_name, date_time=timestamp)
-            info.compress_type = zipfile.ZIP_DEFLATED
+            info.compress_type = zipfile.ZIP_STORED
             info.create_system = 3
             info.external_attr = 0o100644 << 16
             info.extra = b""
