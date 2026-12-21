@@ -1,0 +1,99 @@
+# NewLand Resource Pack
+
+A Minecraft Bedrock Edition resource pack (`Fyennyi Survival`, `v0.1.0`) for the **NewLand** server network. It provides pixel-art rank badges, HUD icons, chat emojis, and custom UI overrides.
+
+- **Format version:** `2`
+- **Version:** `0.1.0`
+- **Minimum engine version:** `1.16.100`
+- **Header UUID:** `046657ce-9023-43c6-ad54-c594107b9674`
+- **Module UUID:** `d211c341-2bc4-4294-a499-b6a9fa2fb997`
+
+## Rank Badges (`font/glyph_E8.png`, `U+E800`–`U+E812`)
+
+Prefix rank glyphs with `§f` (or `&f` in chat formatting plugins like PureChat) so Bedrock Edition does not tint the pixel-art colors.
+
+| Codepoint | Rank |
+| --- | --- |
+| `U+E800` | `Player` |
+| `U+E801` | `Grass` |
+| `U+E802` | `Flower` |
+| `U+E803` | `Berry` |
+| `U+E804` | `Jam` |
+| `U+E805` | `Bee` |
+| `U+E806` | `Nectar` |
+| `U+E807` | `Honey` |
+| `U+E808` | `Wax` |
+| `U+E809` | `Flour` |
+| `U+E80A` | `Cake` |
+| `U+E80B` | `Pie` |
+| `U+E80C` | `YouTuber` |
+| `U+E80D` | `YouTuber+` |
+| `U+E80E` | `Moderator` |
+| `U+E80F` | `Helper` |
+| `U+E810` | `Developer` |
+| `U+E811` | `Builder` |
+| `U+E812` | `Owner` |
+
+## HUD Icons & Chat Emojis (`font/glyph_E1.png`, `U+E100`–`U+E17F`)
+
+- **HUD & utility icons (`U+E100`–`U+E10E`):** includes `U+E102` (coin), `U+E103` (player), `U+E107` (star), `U+E10C` (heart), and other gameplay icons.
+- **Chat emojis (`U+E150`–`U+E17F`):** 48 custom chat reaction emojis and emotes.
+
+## UI Overrides
+
+- `ui/chat_screen.json` — keeps the chat screen open when the player takes damage (`close_on_player_hurt: false`).
+- `ui/hud_screen.json` — restores vanilla `hud.hud_content` and adjusts the actionbar tip offset (`hud_tip_text`).
+- `ui/server_form.json` — custom styling and panel layout for `long_form` and `custom_form` dialogs.
+- `textures/ui/hive/hive_scoreboard_entry.png` & `.json` — nine-slice scoreboard entry background texture.
+- `textures/ui/purpleBorder.png` & `textures/ui/title.png` — UI border and custom server title logo textures.
+
+## Installation
+
+### PocketMine-MP / Axolotl-PM
+
+1. Place `newland-rp.zip` (or `newland-rp.mcpack` renamed to `.zip`) into `resource_packs/`.
+2. Update `resource_packs/resource_packs.yml`:
+   ```yaml
+   force_resources: true
+   resource_stack:
+     - newland-rp.zip
+   ```
+3. Restart the server.
+
+### WaterdogPE
+
+1. Place `newland-rp.zip` into `packs/`.
+2. Enable forced server packs in `config.yml`:
+   ```yaml
+   enable_packs: true
+   force_server_packs: true
+   ```
+3. Restart WaterdogPE.
+
+## Building Locally
+
+```bash
+mkdir -p build
+zip -r -9 build/newland-rp.mcpack manifest.json pack_icon.png font textures ui
+```
+
+## Third-Party Credits
+
+- `ui/chat_screen.json`, `ui/hud_screen.json`, and `textures/ui/hive/*` — originally copyrighted by **Hive Games Limited**.
+- `ui/server_form.json` — modified by **@tlgm2308** (original UI code by **Mojang / Microsoft**).
+
+## Contributing
+
+Contributions are welcome and appreciated! Here's how you can contribute:
+
+1. Fork the project
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+Please make sure to update tests as appropriate and adhere to the existing coding style.
+
+## License
+
+This project is licensed under the CSSM Unlimited License v2.0 (CSSM-ULv2). Please note that this is a custom license. See the [LICENSE](LICENSE) file for details.
