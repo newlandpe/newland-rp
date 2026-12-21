@@ -74,9 +74,17 @@ Prefix rank glyphs with `§f` (or `&f` in chat formatting plugins like PureChat)
 
 ## Building Locally
 
+Validate and build reproducible packages (`build/newland-rp.mcpack`, `build/newland-rp.zip`, and `build/SHA256SUMS.txt`):
+
 ```bash
-mkdir -p build
-zip -r -9 build/newland-rp.mcpack manifest.json pack_icon.png font textures ui
+python3 scripts/validate.py
+python3 scripts/build.py
+```
+
+By default, `scripts/build.py` sorts entries deterministically, normalizes permissions, and pins archive timestamps to `1980-01-01 00:00:00 UTC` so rebuilds produce identical SHA-256 digests across machines. Set `SOURCE_DATE_EPOCH` if you want a custom deterministic timestamp:
+
+```bash
+SOURCE_DATE_EPOCH=$(git log -1 --format=%ct) python3 scripts/build.py
 ```
 
 ## Third-Party Credits
