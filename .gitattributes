@@ -1,0 +1,4 @@
+*.png binary
+*.mcpack binary
+*.zip binary
+*.json text
