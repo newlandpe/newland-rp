@@ -1,5 +1,7 @@
 # NewLand Resource Pack
 
+[![Build](https://github.com/newlandpe/newland-rp/actions/workflows/build.yml/badge.svg)](https://github.com/newlandpe/newland-rp/actions/workflows/build.yml)
+
 A Minecraft Bedrock Edition resource pack (`Fyennyi Survival`, `v0.1.0`) for the **NewLand** server network. It provides pixel-art rank badges, HUD icons, chat emojis, and custom UI overrides.
 
 - **Format version:** `2`
