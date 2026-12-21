@@ -16,25 +16,25 @@ Prefix rank glyphs with `§f` (or `&f` in chat formatting plugins like PureChat)
 
 | Codepoint | Rank | Badge |
 | --- | --- | --- |
-| `U+E800` | `Player` | <img src="docs/ranks/U+E800.png" alt="Player badge" height="28"> |
-| `U+E801` | `Grass` | <img src="docs/ranks/U+E801.png" alt="Grass badge" height="28"> |
-| `U+E802` | `Flower` | <img src="docs/ranks/U+E802.png" alt="Flower badge" height="28"> |
-| `U+E803` | `Berry` | <img src="docs/ranks/U+E803.png" alt="Berry badge" height="28"> |
-| `U+E804` | `Jam` | <img src="docs/ranks/U+E804.png" alt="Jam badge" height="28"> |
-| `U+E805` | `Bee` | <img src="docs/ranks/U+E805.png" alt="Bee badge" height="28"> |
-| `U+E806` | `Nectar` | <img src="docs/ranks/U+E806.png" alt="Nectar badge" height="28"> |
-| `U+E807` | `Honey` | <img src="docs/ranks/U+E807.png" alt="Honey badge" height="28"> |
-| `U+E808` | `Wax` | <img src="docs/ranks/U+E808.png" alt="Wax badge" height="28"> |
-| `U+E809` | `Flour` | <img src="docs/ranks/U+E809.png" alt="Flour badge" height="28"> |
-| `U+E80A` | `Cake` | <img src="docs/ranks/U+E80A.png" alt="Cake badge" height="28"> |
-| `U+E80B` | `Pie` | <img src="docs/ranks/U+E80B.png" alt="Pie badge" height="28"> |
-| `U+E80C` | `YouTuber` | <img src="docs/ranks/U+E80C.png" alt="YouTuber badge" height="28"> |
-| `U+E80D` | `YouTuber+` | <img src="docs/ranks/U+E80D.png" alt="YouTuber+ badge" height="28"> |
-| `U+E80E` | `Moderator` | <img src="docs/ranks/U+E80E.png" alt="Moderator badge" height="28"> |
-| `U+E80F` | `Helper` | <img src="docs/ranks/U+E80F.png" alt="Helper badge" height="28"> |
-| `U+E810` | `Developer` | <img src="docs/ranks/U+E810.png" alt="Developer badge" height="28"> |
-| `U+E811` | `Builder` | <img src="docs/ranks/U+E811.png" alt="Builder badge" height="28"> |
-| `U+E812` | `Owner` | <img src="docs/ranks/U+E812.png" alt="Owner badge" height="28"> |
+| `U+E800` | `Player` | <img src="docs/ranks/U+E800.png" alt="Player badge" height="14"> |
+| `U+E801` | `Grass` | <img src="docs/ranks/U+E801.png" alt="Grass badge" height="14"> |
+| `U+E802` | `Flower` | <img src="docs/ranks/U+E802.png" alt="Flower badge" height="14"> |
+| `U+E803` | `Berry` | <img src="docs/ranks/U+E803.png" alt="Berry badge" height="14"> |
+| `U+E804` | `Jam` | <img src="docs/ranks/U+E804.png" alt="Jam badge" height="14"> |
+| `U+E805` | `Bee` | <img src="docs/ranks/U+E805.png" alt="Bee badge" height="14"> |
+| `U+E806` | `Nectar` | <img src="docs/ranks/U+E806.png" alt="Nectar badge" height="14"> |
+| `U+E807` | `Honey` | <img src="docs/ranks/U+E807.png" alt="Honey badge" height="14"> |
+| `U+E808` | `Wax` | <img src="docs/ranks/U+E808.png" alt="Wax badge" height="14"> |
+| `U+E809` | `Flour` | <img src="docs/ranks/U+E809.png" alt="Flour badge" height="14"> |
+| `U+E80A` | `Cake` | <img src="docs/ranks/U+E80A.png" alt="Cake badge" height="14"> |
+| `U+E80B` | `Pie` | <img src="docs/ranks/U+E80B.png" alt="Pie badge" height="14"> |
+| `U+E80C` | `YouTuber` | <img src="docs/ranks/U+E80C.png" alt="YouTuber badge" height="14"> |
+| `U+E80D` | `YouTuber+` | <img src="docs/ranks/U+E80D.png" alt="YouTuber+ badge" height="14"> |
+| `U+E80E` | `Moderator` | <img src="docs/ranks/U+E80E.png" alt="Moderator badge" height="14"> |
+| `U+E80F` | `Helper` | <img src="docs/ranks/U+E80F.png" alt="Helper badge" height="14"> |
+| `U+E810` | `Developer` | <img src="docs/ranks/U+E810.png" alt="Developer badge" height="14"> |
+| `U+E811` | `Builder` | <img src="docs/ranks/U+E811.png" alt="Builder badge" height="14"> |
+| `U+E812` | `Owner` | <img src="docs/ranks/U+E812.png" alt="Owner badge" height="14"> |
 
 ## HUD Icons & Chat Emojis (`font/glyph_E1.png`, `U+E100`–`U+E17F`)
 
