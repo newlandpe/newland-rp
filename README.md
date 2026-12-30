@@ -164,10 +164,6 @@ Prefix rank glyphs with `§f` (or `&f` in chat formatting plugins like PureChat)
 
 </details>
 
-## Server Logo (`font/glyph_E3.png`, `U+E300`–`U+E301`)
-
-The NewLand wordmark, split into two glyphs. Write them together (`U+E300U+E301`), prefixed with `§f` to keep the original colors.
-
 ## UI Overrides
 
 - `ui/chat_screen.json` — keeps the chat screen open when the player takes damage (`close_on_player_hurt: false`).
