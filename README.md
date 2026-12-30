@@ -10,7 +10,7 @@ A Minecraft Bedrock Edition resource pack (`Fyennyi Survival`, `v0.2.0`) for the
 - **Header UUID:** `046657ce-9023-43c6-ad54-c594107b9674`
 - **Module UUID:** `d211c341-2bc4-4294-a499-b6a9fa2fb997`
 
-## Rank Badges (`font/glyph_E8.png`, `U+E800`–`U+E812`)
+## Rank Badges (`font/glyph_E8.png`, `U+E800`–`U+E811`)
 
 Prefix rank glyphs with `§f` (or `&f` in chat formatting plugins like PureChat) so Bedrock Edition does not tint the pixel-art colors.
 
@@ -29,12 +29,11 @@ Prefix rank glyphs with `§f` (or `&f` in chat formatting plugins like PureChat)
 | `U+E80A` | `Cake` | <img src="docs/ranks/U+E80A.png" alt="Cake badge" height="14"> |
 | `U+E80B` | `Pie` | <img src="docs/ranks/U+E80B.png" alt="Pie badge" height="14"> |
 | `U+E80C` | `YouTuber` | <img src="docs/ranks/U+E80C.png" alt="YouTuber badge" height="14"> |
-| `U+E80D` | `YouTuber+` | <img src="docs/ranks/U+E80D.png" alt="YouTuber+ badge" height="14"> |
-| `U+E80E` | `Moderator` | <img src="docs/ranks/U+E80E.png" alt="Moderator badge" height="14"> |
-| `U+E80F` | `Helper` | <img src="docs/ranks/U+E80F.png" alt="Helper badge" height="14"> |
-| `U+E810` | `Developer` | <img src="docs/ranks/U+E810.png" alt="Developer badge" height="14"> |
-| `U+E811` | `Builder` | <img src="docs/ranks/U+E811.png" alt="Builder badge" height="14"> |
-| `U+E812` | `Owner` | <img src="docs/ranks/U+E812.png" alt="Owner badge" height="14"> |
+| `U+E80D` | `Moderator` | <img src="docs/ranks/U+E80D.png" alt="Moderator badge" height="14"> |
+| `U+E80E` | `Helper` | <img src="docs/ranks/U+E80E.png" alt="Helper badge" height="14"> |
+| `U+E80F` | `Developer` | <img src="docs/ranks/U+E80F.png" alt="Developer badge" height="14"> |
+| `U+E810` | `Builder` | <img src="docs/ranks/U+E810.png" alt="Builder badge" height="14"> |
+| `U+E811` | `Owner` | <img src="docs/ranks/U+E811.png" alt="Owner badge" height="14"> |
 
 ## HUD Icons & Chat Emojis (`font/glyph_E1.png`, `U+E100`–`U+E17F`)
 
