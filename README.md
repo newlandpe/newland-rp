@@ -2,10 +2,10 @@
 
 [![Build](https://github.com/newlandpe/newland-rp/actions/workflows/build.yml/badge.svg)](https://github.com/newlandpe/newland-rp/actions/workflows/build.yml)
 
-A Minecraft Bedrock Edition resource pack (`Fyennyi Survival`, `v0.1.0`) for the **NewLand** server network. It provides pixel-art rank badges, HUD icons, chat emojis, and custom UI overrides.
+A Minecraft Bedrock Edition resource pack (`Fyennyi Survival`, `v0.2.0`) for the **NewLand** server network. It provides pixel-art rank badges, HUD icons, chat emojis, UI icons, and custom UI overrides.
 
 - **Format version:** `2`
-- **Version:** `0.1.0`
+- **Version:** `0.2.0`
 - **Minimum engine version:** `1.16.100`
 - **Header UUID:** `046657ce-9023-43c6-ad54-c594107b9674`
 - **Module UUID:** `d211c341-2bc4-4294-a499-b6a9fa2fb997`
@@ -40,6 +40,129 @@ Prefix rank glyphs with `§f` (or `&f` in chat formatting plugins like PureChat)
 
 - **HUD & utility icons (`U+E100`–`U+E10E`):** includes `U+E102` (coin), `U+E103` (player), `U+E107` (star), `U+E10C` (heart), and other gameplay icons.
 - **Chat emojis (`U+E150`–`U+E17F`):** 48 custom chat reaction emojis and emotes.
+
+## UI Icons (`font/glyph_E2.png`, `U+E200`–`U+E26E`)
+
+111 white 16×16 icons. Use the glyph in text, or `textures/newland/icons/<name>` as a form button image.
+
+<details>
+<summary>All icons</summary>
+
+| Codepoint | Name |
+| --- | --- |
+| `U+E200` | `apple` |
+| `U+E201` | `axe` |
+| `U+E202` | `back` |
+| `U+E203` | `bank` |
+| `U+E204` | `bell` |
+| `U+E205` | `sneaker` |
+| `U+E206` | `bow` |
+| `U+E207` | `brick` |
+| `U+E208` | `cancel` |
+| `U+E209` | `cart` |
+| `U+E20A` | `chart` |
+| `U+E20B` | `chat` |
+| `U+E20C` | `chat_add` |
+| `U+E20D` | `chat_no` |
+| `U+E20E` | `chat_ok` |
+| `U+E20F` | `chat_remove` |
+| `U+E210` | `clock` |
+| `U+E211` | `coin` |
+| `U+E212` | `coin_add` |
+| `U+E213` | `coin_no` |
+| `U+E214` | `coin_ok` |
+| `U+E215` | `coin_remove` |
+| `U+E216` | `compass` |
+| `U+E217` | `confirm` |
+| `U+E218` | `crown` |
+| `U+E219` | `down` |
+| `U+E21A` | `edit` |
+| `U+E21B` | `exit` |
+| `U+E21C` | `eye` |
+| `U+E21D` | `fish` |
+| `U+E21E` | `flag` |
+| `U+E21F` | `flag_add` |
+| `U+E220` | `flag_no` |
+| `U+E221` | `flag_ok` |
+| `U+E222` | `flag_remove` |
+| `U+E223` | `forward` |
+| `U+E224` | `gem` |
+| `U+E225` | `gift` |
+| `U+E226` | `globe` |
+| `U+E227` | `hammer` |
+| `U+E228` | `heart` |
+| `U+E229` | `home` |
+| `U+E22A` | `home_add` |
+| `U+E22B` | `home_no` |
+| `U+E22C` | `home_ok` |
+| `U+E22D` | `home_remove` |
+| `U+E22E` | `info` |
+| `U+E22F` | `key` |
+| `U+E230` | `key_add` |
+| `U+E231` | `key_no` |
+| `U+E232` | `key_ok` |
+| `U+E233` | `key_remove` |
+| `U+E234` | `lock` |
+| `U+E235` | `mail` |
+| `U+E236` | `mail_add` |
+| `U+E237` | `mail_no` |
+| `U+E238` | `mail_ok` |
+| `U+E239` | `mail_remove` |
+| `U+E23A` | `menu` |
+| `U+E23B` | `minus` |
+| `U+E23C` | `pause` |
+| `U+E23D` | `pickaxe` |
+| `U+E23E` | `pin` |
+| `U+E23F` | `pin_add` |
+| `U+E240` | `pin_no` |
+| `U+E241` | `pin_ok` |
+| `U+E242` | `pin_remove` |
+| `U+E243` | `play` |
+| `U+E244` | `plus` |
+| `U+E245` | `portal` |
+| `U+E246` | `portal_add` |
+| `U+E247` | `portal_no` |
+| `U+E248` | `portal_ok` |
+| `U+E249` | `portal_remove` |
+| `U+E24A` | `potion` |
+| `U+E24B` | `power` |
+| `U+E24C` | `question` |
+| `U+E24D` | `refresh` |
+| `U+E24E` | `search` |
+| `U+E24F` | `server` |
+| `U+E250` | `server_add` |
+| `U+E251` | `server_no` |
+| `U+E252` | `server_ok` |
+| `U+E253` | `server_remove` |
+| `U+E254` | `settings` |
+| `U+E255` | `shield` |
+| `U+E256` | `shield_add` |
+| `U+E257` | `shield_no` |
+| `U+E258` | `shield_ok` |
+| `U+E259` | `shield_remove` |
+| `U+E25A` | `shovel` |
+| `U+E25B` | `skull` |
+| `U+E25C` | `star` |
+| `U+E25D` | `stop` |
+| `U+E25E` | `sword` |
+| `U+E25F` | `trash` |
+| `U+E260` | `trophy` |
+| `U+E261` | `unlock` |
+| `U+E262` | `up` |
+| `U+E263` | `user` |
+| `U+E264` | `user_add` |
+| `U+E265` | `user_no` |
+| `U+E266` | `user_ok` |
+| `U+E267` | `user_remove` |
+| `U+E268` | `users` |
+| `U+E269` | `users_add` |
+| `U+E26A` | `users_no` |
+| `U+E26B` | `users_ok` |
+| `U+E26C` | `users_remove` |
+| `U+E26D` | `warning` |
+| `U+E26E` | `wheat` |
+
+</details>
 
 ## UI Overrides
 
