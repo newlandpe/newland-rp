@@ -172,6 +172,8 @@ The NewLand wordmark, split into two glyphs. Write them together (`U+E300U+E301`
 
 - `ui/chat_screen.json` — keeps the chat screen open when the player takes damage (`close_on_player_hurt: false`).
 - `ui/hud_screen.json` — restores vanilla `hud.hud_content` and adjusts the actionbar tip offset (`hud_tip_text`).
+- `ui/scoreboards.json` & `ui/newland/scoreboard.json` — replaces the sidebar scoreboard with a right-aligned panel that slides in, with an animated NewLand logo and hidden scores (registered in `ui/_ui_defs.json`).
+- `textures/ui/newland/*` — scoreboard background (nine-slice) and the 60-frame logo animation strip.
 - `ui/server_form.json` — custom styling and panel layout for `long_form` and `custom_form` dialogs.
 - `textures/ui/hive/hive_scoreboard_entry.png` & `.json` — nine-slice scoreboard entry background texture.
 - `textures/ui/purpleBorder.png` & `textures/ui/title.png` — UI border and custom server title logo textures.

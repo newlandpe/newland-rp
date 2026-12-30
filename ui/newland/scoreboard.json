@@ -1,0 +1,157 @@
+{
+  "namespace": "newland_scoreboard",
+  "main": {
+    "type": "panel",
+    "size": [
+      "100%cm",
+      "100%cm"
+    ],
+    "anchor_from": "right_middle",
+    "anchor_to": "right_middle",
+    "anims": [
+      {
+        "slide_in": {
+          "anim_type": "offset",
+          "easing": "out_cubic",
+          "duration": 2,
+          "from": [
+            "100%",
+            0
+          ],
+          "to": [
+            -5,
+            0
+          ]
+        }
+      }
+    ],
+    "bindings": [
+      {
+        "binding_name": "#scoreboard_sidebar_visible",
+        "binding_type": "global",
+        "binding_name_override": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "contents@newland_scoreboard.contents": {}
+      },
+      {
+        "background": {
+          "type": "image",
+          "texture": "textures/ui/newland/background",
+          "alpha": 0.7,
+          "size": [
+            "100%sm + 8px",
+            "100%sm + 8px"
+          ],
+          "anchor_from": "center",
+          "anchor_to": "center"
+        }
+      }
+    ]
+  },
+  "contents": {
+    "type": "stack_panel",
+    "orientation": "vertical",
+    "size": [
+      "100%cm",
+      "100%c"
+    ],
+    "controls": [
+      {
+        "logo": {
+          "type": "panel",
+          "size": [
+            "100%cm",
+            39
+          ],
+          "anchor_from": "top_middle",
+          "anchor_to": "top_middle",
+          "controls": [
+            {
+              "shine": {
+                "type": "image",
+                "texture": "textures/ui/newland/logo",
+                "size": [
+                  66,
+                  39
+                ],
+                "uv_size": [
+                  66,
+                  39
+                ],
+                "layer": 1,
+                "anchor_from": "center",
+                "anchor_to": "center",
+                "anims": [
+                  {
+                    "flip_book": {
+                      "anim_type": "flip_book",
+                      "frame_count": 60,
+                      "fps": 20,
+                      "easing": "linear"
+                    }
+                  }
+                ]
+              }
+            }
+          ],
+          "inherit_max_sibling_width": true
+        }
+      },
+      {
+        "padding": {
+          "type": "panel",
+          "size": [
+            0,
+            3
+          ]
+        }
+      },
+      {
+        "entries@newland_scoreboard.entries": {}
+      }
+    ]
+  },
+  "entries": {
+    "type": "stack_panel",
+    "orientation": "vertical",
+    "size": [
+      "100%cm",
+      "100%c"
+    ],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "collection_name": "scoreboard_players",
+    "factory": {
+      "name": "player_list_factory",
+      "control_name": "newland_scoreboard.entry"
+    },
+    "bindings": [
+      {
+        "binding_name": "#scoreboard_sidebar_size",
+        "binding_type": "global",
+        "binding_name_override": "#collection_length"
+      }
+    ]
+  },
+  "entry": {
+    "type": "label",
+    "text": "#player_name_sidebar",
+    "size": [
+      "default",
+      10
+    ],
+    "layer": 1,
+    "shadow": true,
+    "locked_alpha": 1.0,
+    "bindings": [
+      {
+        "binding_name": "#player_name_sidebar",
+        "binding_type": "collection",
+        "binding_collection_name": "scoreboard_players"
+      }
+    ]
+  }
+}
