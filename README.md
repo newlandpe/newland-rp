@@ -71,20 +71,9 @@ Prefix rank glyphs with `§f` (or `&f` in chat formatting plugins like PureChat)
    ```
 3. Restart WaterdogPE.
 
-## Building Locally
+## Build
 
-Validate and build reproducible packages (`build/newland-rp.mcpack`, `build/newland-rp.zip`, and `build/SHA256SUMS.txt`):
-
-```bash
-python3 scripts/validate.py
-python3 scripts/build.py
-```
-
-By default, `scripts/build.py` sorts entries deterministically, normalizes permissions, and pins archive timestamps to `1980-01-01 00:00:00 UTC` so rebuilds produce identical SHA-256 digests across machines. Set `SOURCE_DATE_EPOCH` if you want a custom deterministic timestamp:
-
-```bash
-SOURCE_DATE_EPOCH=$(git log -1 --format=%ct) python3 scripts/build.py
-```
+GitHub Actions validates and builds the pack on pushes to `main`, pull requests, and manual runs using [bedrock-pack-action](https://github.com/newlandpe/bedrock-pack-action). Pushing a `v*` tag publishes `newland-rp.mcpack`, `newland-rp.zip`, and `SHA256SUMS.txt` in a GitHub Release.
 
 ## Third-Party Credits
 
