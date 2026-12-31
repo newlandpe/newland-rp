@@ -1,9 +1,9 @@
 # <img src="pack_icon.png" align="right" width="128" alt="NewLand Resource Pack logo">NewLand Resource Pack [![Build](https://github.com/newlandpe/newland-rp/actions/workflows/build.yml/badge.svg)](https://github.com/newlandpe/newland-rp/actions/workflows/build.yml)
 
-A Minecraft Bedrock Edition resource pack for the **NewLand** server network (`v0.4.0`). It provides pixel-art rank badges, HUD icons, chat emojis, UI icons, and custom UI overrides.
+A Minecraft Bedrock Edition resource pack for the **NewLand** server network (`v0.4.1`). It provides pixel-art rank badges, HUD icons, chat emojis, and custom UI overrides.
 
 - **Format version:** `2`
-- **Version:** `0.4.0`
+- **Version:** `0.4.1`
 - **Minimum engine version:** `1.16.100`
 - **Header UUID:** `046657ce-9023-43c6-ad54-c594107b9674`
 - **Module UUID:** `d211c341-2bc4-4294-a499-b6a9fa2fb997`
