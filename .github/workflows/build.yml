@@ -19,11 +19,10 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v7
 
-      - name: Validate resource pack
-        run: python3 scripts/validate.py
-
-      - name: Build resource pack
-        run: python3 scripts/build.py
+      - name: Validate and build resource pack
+        uses: newlandpe/bedrock-pack-action@v1
+        with:
+          pack-name: newland-rp
 
       - name: Upload package artifact
         uses: actions/upload-artifact@v7
